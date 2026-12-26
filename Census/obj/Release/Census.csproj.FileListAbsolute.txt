@@ -1,0 +1,15 @@
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.csproj.AssemblyReference.cache
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.Form1.resources
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.Form2.resources
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.Form3.resources
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.Form5.resources
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.Properties.Resources.resources
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.csproj.GenerateResource.cache
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.csproj.CoreCompileInputs.cache
+C:\Users\hansi\Desktop\C#\Census\Census\bin\Release\Database.mdf
+C:\Users\hansi\Desktop\C#\Census\Census\bin\Release\Database_log.ldf
+C:\Users\hansi\Desktop\C#\Census\Census\bin\Release\Census.exe.config
+C:\Users\hansi\Desktop\C#\Census\Census\bin\Release\Census.exe
+C:\Users\hansi\Desktop\C#\Census\Census\bin\Release\Census.pdb
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.exe
+C:\Users\hansi\Desktop\C#\Census\Census\obj\Release\Census.pdb
